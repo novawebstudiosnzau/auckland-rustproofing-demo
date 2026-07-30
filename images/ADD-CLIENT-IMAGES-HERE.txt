@@ -1,0 +1,1 @@
+Add business-approved photos here, then update the image paths in style.css or index.html.
